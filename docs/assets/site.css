@@ -191,6 +191,92 @@ a:hover {
   color: #1e3a8a;
 }
 
+.callout {
+  margin: 0.9em 0;
+  padding: 10px 14px 12px;
+  border-radius: 8px;
+  border-left: 4px solid #93c5fd;
+  background: #eff6ff;
+}
+
+.callout-title {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.callout p:last-child {
+  margin-bottom: 0;
+}
+
+.callout-tip {
+  border-left-color: #10b981;
+  background: #ecfdf5;
+}
+
+.callout-tip .callout-title {
+  color: #047857;
+}
+
+.callout-note {
+  border-left-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.callout-note .callout-title {
+  color: #1d4ed8;
+}
+
+.callout-important {
+  border-left-color: #a855f7;
+  background: #f5f3ff;
+}
+
+.callout-important .callout-title {
+  color: #7e22ce;
+}
+
+.callout-warning,
+.callout-caution {
+  border-left-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.callout-warning .callout-title,
+.callout-caution .callout-title {
+  color: #b45309;
+}
+
+.todo-box {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #94a3b8;
+  border-radius: 4px;
+  vertical-align: middle;
+  background: #fff;
+}
+
+.todo-box.done {
+  border-color: #2563eb;
+  background: #dbeafe;
+  position: relative;
+}
+
+.todo-box.done::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 5px;
+  height: 10px;
+  border: solid #1d4ed8;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
   background: var(--surface);
