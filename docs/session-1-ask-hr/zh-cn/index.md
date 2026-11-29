@@ -442,8 +442,7 @@ Task 6 的进阶问题可能回答不完整。本任务通过追加指令并复�
 4. 上传 `leave-request-drafter-skill.zip`（开始前准备中的文件 2）。请上传完整 `.zip`，不要解压。  
 5. 选中新技能并检查 **name / description / instructions** 及附带文件。
 
-<details>
-<summary><strong>查看包内 SKILL.md</strong></summary>
+**查看包内 SKILL.md**
 
 ```markdown
 ---
@@ -505,8 +504,6 @@ Thank you,
 - Show how you counted the number of days.
 - Keep the whole answer under 200 words.
 ```
-
-</details>
 
 **Compare：**比较 Task 8.1 自动生成的技能与这个现成技能：哪一个步骤更清晰？哪个输出格式更精确？哪个 description 更容易让智能体判断**何时调用**？
 
@@ -616,4 +613,3 @@ Mega Sale 周期间我可以请年假吗？
 5. 用 Task 8.3 的测试请求重新验证。
 
 > 把步骤直接写进 Instructions 可以工作，但会让全局指令越来越长。相比之下，skill 更短、更聚焦、可复用，也只在需要时触发。
-
