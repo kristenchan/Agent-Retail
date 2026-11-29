@@ -150,6 +150,28 @@ a:hover {
   overflow-x: auto;
 }
 
+.markdown-body pre.copy-enabled {
+  position: relative;
+  padding-top: 40px;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: 1px solid #334155;
+  background: #111827;
+  color: #f8fafc;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  background: #1f2937;
+}
+
 .markdown-body code {
   background: #f3f4f6;
   border-radius: 4px;

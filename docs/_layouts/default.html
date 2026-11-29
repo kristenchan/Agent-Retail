@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
   <meta name="description" content="{{ site.description | escape }}">
-  <link rel="stylesheet" href="{{ '/assets/site.css?v=20261130-1' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css?v=20261130-2' | relative_url }}">
 </head>
 <body>
   <header class="site-header">
@@ -28,5 +28,68 @@
       {{ site.title }}
     </div>
   </footer>
+  <script>
+    (function () {
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(text);
+        }
+        return new Promise(function (resolve, reject) {
+          try {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.focus();
+            ta.select();
+            var ok = document.execCommand('copy');
+            document.body.removeChild(ta);
+            if (ok) resolve();
+            else reject(new Error('copy failed'));
+          } catch (e) {
+            reject(e);
+          }
+        });
+      }
+
+      function addCopyButtons() {
+        var blocks = document.querySelectorAll('.language-text pre');
+        blocks.forEach(function (pre) {
+          if (pre.querySelector('.copy-btn')) return;
+          pre.classList.add('copy-enabled');
+
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'copy-btn';
+          btn.textContent = 'Copy';
+          btn.setAttribute('aria-label', 'Copy prompt');
+          btn.addEventListener('click', function () {
+            var code = pre.querySelector('code');
+            var text = code ? code.innerText : pre.innerText;
+            copyText(text).then(function () {
+              btn.textContent = 'Copied';
+              setTimeout(function () {
+                btn.textContent = 'Copy';
+              }, 1200);
+            }).catch(function () {
+              btn.textContent = 'Failed';
+              setTimeout(function () {
+                btn.textContent = 'Copy';
+              }, 1200);
+            });
+          });
+
+          pre.appendChild(btn);
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', addCopyButtons);
+      } else {
+        addCopyButtons();
+      }
+    })();
+  </script>
 </body>
 </html>
