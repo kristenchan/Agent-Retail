@@ -16,6 +16,5 @@ In this lab, you use Agent Builder to create an Ask HR agent that answers leave 
 
 ## Language
 
-| English | 简体中文 | 繁體中文 |
+| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
 |---|---|---|
-| [Open](en/) | [打开](zh-cn/) | [開啟](zh-tw/) |
