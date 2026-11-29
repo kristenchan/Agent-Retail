@@ -1,6 +1,9 @@
 ---
 title: Build Your Own Agents with Microsoft 365 Copilot
+layout: null
 ---
+
+# Build Your Own Agents with Microsoft 365 Copilot
 
 Welcome! In these hands-on labs, you build AI agents for Tailwind Traders, a simulated health and beauty retailer.
 
