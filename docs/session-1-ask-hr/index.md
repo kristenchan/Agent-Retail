@@ -16,6 +16,10 @@ In this lab, you use Agent Builder to create an Ask HR agent that answers leave 
 
 ## Language
 
-| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
-|---|---|---|
-| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
+<table>
+  <tr>
+    <td><a href="en/">English</a></td>
+    <td><a href="zh-cn/">简体中文</a></td>
+    <td><a href="zh-tw/">繁體中文</a></td>
+  </tr>
+</table>

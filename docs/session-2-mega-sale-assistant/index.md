@@ -16,6 +16,10 @@ In this lab, you create a process-driven assistant that answers sale questions a
 
 ## Language
 
-| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
-|---|---|---|
-| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
+<table>
+  <tr>
+    <td><a href="en/">English</a></td>
+    <td><a href="zh-cn/">简体中文</a></td>
+    <td><a href="zh-tw/">繁體中文</a></td>
+  </tr>
+</table>
