@@ -1,6 +1,5 @@
 ---
 title: Build Your Own Agents with Microsoft 365 Copilot
-layout: null
 ---
 
 # Build Your Own Agents with Microsoft 365 Copilot

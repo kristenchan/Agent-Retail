@@ -4,3 +4,8 @@ theme: minima
 markdown: kramdown
 permalink: pretty
 header_pages: []
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
