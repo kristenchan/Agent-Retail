@@ -18,3 +18,4 @@ In this lab, you design a guided process that collects leave details, checks pol
 
 | [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
 |---|---|---|
+| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |

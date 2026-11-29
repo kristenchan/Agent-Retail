@@ -18,3 +18,4 @@ In this lab, you use Agent Builder to create an Ask HR agent that answers leave 
 
 | [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
 |---|---|---|
+| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |

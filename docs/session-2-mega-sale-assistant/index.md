@@ -18,3 +18,4 @@ In this lab, you create a process-driven assistant that answers sale questions a
 
 | [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
 |---|---|---|
+| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |

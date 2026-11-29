@@ -18,3 +18,4 @@ In this lab, you create an analysis-focused agent for Mega Sale data and extend 
 
 | [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
 |---|---|---|
+| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
