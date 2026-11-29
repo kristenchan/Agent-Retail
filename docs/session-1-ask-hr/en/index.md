@@ -448,8 +448,7 @@ Skills don't have to be written from scratch. You can upload a skill that a coll
 4. Upload `leave-request-drafter-skill.zip` (File 2 from **Before you start**). Upload the complete `.zip` file; don't unzip it.
 5. Select the new skill, and review its **name**, **description**, **instructions** and included files.
 
-<details>
-<summary><strong>See the SKILL.md inside the package</strong></summary>
+**See the SKILL.md inside the package**
 
 ```markdown
 ---
@@ -511,8 +510,6 @@ Thank you,
 - Show how you counted the number of days.
 - Keep the whole answer under 200 words.
 ```
-
-</details>
 
 **Compare:** Look at the skill Agent Builder wrote in Task 8.1 and this ready-made skill. Which one has clearer steps? Which has a more precise output format? Which description makes it easier for the agent to know **when** to use the skill?
 
@@ -623,4 +620,3 @@ If your environment doesn't show **Skills**, you can still give the agent the le
 5. Test the agent with the requests in Task 8.3.
 
 > Adding steps to the instructions works, but every rule you add makes the instructions longer, and instructions apply to **every** conversation. A skill keeps the main instructions short, is used **only** when it's needed, and can be reused in other agents.
-
