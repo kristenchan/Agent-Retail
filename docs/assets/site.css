@@ -180,6 +180,75 @@ a:hover {
   padding: 14px 0 20px;
 }
 
+.back-link {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.session-subtitle {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+.session-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 18px;
+  background: #fafafa;
+}
+
+.session-card h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.session-card ul {
+  margin-bottom: 0;
+}
+
+.language-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.language-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  padding: 14px;
+}
+
+.language-card h3 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+}
+
+.language-card p {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.btn-link {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid #bfdbfe;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+.btn-link:hover {
+  background: #dbeafe;
+  color: #1e40af;
+  text-decoration: none;
+}
+
 @media (max-width: 760px) {
   .header-row {
     min-height: 56px;
@@ -192,5 +261,9 @@ a:hover {
 
   .markdown-body h1 {
     font-size: 1.55rem;
+  }
+
+  .language-grid {
+    grid-template-columns: 1fr;
   }
 }
