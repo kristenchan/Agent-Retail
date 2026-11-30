@@ -26,6 +26,37 @@ Welcome! In these hands-on labs, you build AI agents for Tailwind Traders, a sim
 
 Tailwind Traders runs physical stores and an online shop. During **Mega Sale Week** (December 1-7), teams across HR, Store Operations, Trading & Merchandising, Marketing, Customer Service, and Finance all need faster answers and more consistent execution.
 
+### About Tailwind Traders
+
+Tailwind Traders is a health and beauty retailer operating both physical stores and an online shop. It offers a wide range of products, including skincare, cosmetics, personal care, health and wellness products, and its own-brand collections.
+
+Customers can shop in-store or online, and many are members of the Tailwind Rewards loyalty programme.
+
+Behind every store visit, many teams work together:
+
+| Team | What they do |
+|---|---|
+| Store Operations | Run the stores day to day: displays, checkout, stock and customer service on the floor |
+| Trading & Merchandising | Choose products, plan stock and set up promotions with suppliers |
+| Marketing | Plan campaigns, social media and member communications |
+| Customer Service | Answer customer questions and complaints across channels |
+| HR | Look after people: staffing, leave, benefits and training |
+| Finance | Track sales, margins and promotion results |
+
+### The event: Mega Sale Week
+
+Every year, from 1 to 7 December, Tailwind Traders runs Mega Sale Week, a 7-day storewide sale (fictional). It includes storewide discounts, double Tailwind Rewards points and limited-edition bundles. You can do these labs at any time of year: the sale dates repeat every year, and no lab depends on a specific year.
+
+For the business, this is the busiest week of the year. Every team is involved at the same time and everyone has questions:
+
+- **Store Operations:** "When does the display need to be ready?"
+- **Trading & Merchandising:** "Which items are excluded from the discount?"
+- **Marketing, Customer Service:** "Can members use an e-coupon on top of the sale price?"
+- **Finance:** "How did day one perform?"
+- **Everyone:** "Can I take annual leave during the sale?"
+
+That makes it the perfect place to see how AI agents can help.
+
 > [!IMPORTANT]
 > **Tailwind Traders** is a simulated company used for these labs. All policies, people, figures, and data are fictional and created for training only.
 
